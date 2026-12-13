@@ -1,4 +1,4 @@
-# lsmtree
+# Velocity KV - Optimized Key Value Storage Engine
 
 A small embedded key-value store in C++17. You link it into a program and call
 `Put` and `Get`; if the machine dies right after `Put` returns, the data is
